@@ -1,0 +1,43 @@
+[package]
+name = "tessera"
+version = "0.1.0"
+edition = "2021"
+
+[lints]
+workspace = true
+
+[dependencies]
+tessera-derive = { path = "derive", version = "0.1.0" }
+
+[workspace]
+members = ["derive"]
+resolver = "2"
+
+[workspace.lints.rust]
+unused_qualifications = "deny"
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+pedantic = { level = "deny", priority = -1 }
+nursery = { level = "deny", priority = -1 }
+too_many_arguments = "forbid"
+too_many_lines = "forbid"
+unwrap_used = "forbid"
+expect_used = "forbid"
+indexing_slicing = "forbid"
+arithmetic_side_effects = "forbid"
+unreachable = "forbid"
+unimplemented = "forbid"
+unchecked_time_subtraction = "forbid"
+todo = "forbid"
+string_slice = "forbid"
+panic_in_result_fn = "forbid"
+panic = "forbid"
+exit = "forbid"
+as_conversions = "forbid"
+allow_attributes = "forbid"
+allow_attributes_without_reason = "forbid"
+dbg_macro = "forbid"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+missing_safety_doc = "allow"
